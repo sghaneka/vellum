@@ -1,0 +1,25 @@
+# Composer-managed code (restored with: ddev composer install)
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+/drush/Commands/contrib/
+
+# User-uploaded files and generated assets (content, not code)
+/web/sites/*/files/
+/private/
+
+# Local-only settings
+/web/sites/*/settings.local.php
+/web/sites/*/settings.ddev.php
+
+# Database dumps
+*.sql
+*.sql.gz
+
+# Editor/OS noise
+.idea/
+.vscode/
+.DS_Store
