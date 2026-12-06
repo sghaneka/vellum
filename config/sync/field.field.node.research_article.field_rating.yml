@@ -1,0 +1,21 @@
+uuid: e27a7b79-78c9-43ca-8d32-e26b0a496b78
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_rating
+    - node.type.research_article
+  module:
+    - options
+id: node.research_article.field_rating
+field_name: field_rating
+entity_type: node
+bundle: research_article
+label: Rating
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

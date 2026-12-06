@@ -1,0 +1,89 @@
+uuid: db14ea3d-00a9-45eb-a559-e0b9429b6dd0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.research_article.field_analyst
+    - field.field.node.research_article.field_company
+    - field.field.node.research_article.field_document_type
+    - field.field.node.research_article.field_publication_date
+    - field.field.node.research_article.field_rating
+    - field.field.node.research_article.field_sector
+    - field.field.node.research_article.field_tags
+    - field.field.node.research_article.field_template_version
+    - node.type.research_article
+  module:
+    - datetime
+    - options
+    - user
+id: node.research_article.default
+targetEntityType: node
+bundle: research_article
+mode: default
+content:
+  field_analyst:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_company:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_document_type:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_publication_date:
+    type: datetime_default
+    label: inline
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_rating:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_sector:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_tags:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_template_version:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 7
+    region: content
+hidden:
+  links: true

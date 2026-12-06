@@ -1,0 +1,30 @@
+uuid: 71e4a4a5-c19a-4a89-9e28-5e01cd56de95
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_document_type
+field_name: field_document_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: company_research
+      label: 'Company Research'
+    -
+      value: credit_research
+      label: 'Credit Research'
+    -
+      value: market_research
+      label: 'Market Research'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

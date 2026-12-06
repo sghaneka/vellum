@@ -1,0 +1,25 @@
+uuid: d8c323bd-2319-4f8b-8989-0eed6d8b7dca
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sector
+    - node.type.research_article
+    - taxonomy.vocabulary.sectors
+id: node.research_article.field_sector
+field_name: field_sector
+entity_type: node
+bundle: research_article
+label: Sector
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      sectors: sectors
+    auto_create: false
+field_type: entity_reference

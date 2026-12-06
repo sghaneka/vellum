@@ -1,0 +1,9 @@
+uuid: e67d25b4-65d0-4d07-adef-91d8905e1baa
+langcode: en
+status: true
+dependencies: {  }
+name: Companies
+vid: companies
+description: 'Companies covered by research.'
+weight: 0
+new_revision: false

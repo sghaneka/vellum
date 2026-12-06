@@ -1,0 +1,9 @@
+uuid: 90e7ccd1-5e2e-4881-8207-caabc766c318
+langcode: en
+status: true
+dependencies: {  }
+name: Sectors
+vid: sectors
+description: 'Industry sectors (GICS-style).'
+weight: 0
+new_revision: false

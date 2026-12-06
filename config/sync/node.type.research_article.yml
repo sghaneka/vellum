@@ -1,0 +1,11 @@
+uuid: c6171c29-08ab-40f1-ba68-45715796db0e
+langcode: en
+status: true
+dependencies: {  }
+name: 'Research Article'
+type: research_article
+description: 'A structured research document written by an analyst.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

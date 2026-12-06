@@ -1,0 +1,25 @@
+uuid: cbe8af34-23af-48d7-9322-b7471a9c9057
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_company
+    - node.type.research_article
+    - taxonomy.vocabulary.companies
+id: node.research_article.field_company
+field_name: field_company
+entity_type: node
+bundle: research_article
+label: Company
+description: 'Start typing to pick a company; new names are created automatically.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      companies: companies
+    auto_create: true
+field_type: entity_reference

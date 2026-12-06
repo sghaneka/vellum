@@ -1,0 +1,21 @@
+uuid: e5e62db4-68c3-44ad-9d08-c0dc5d7e94d0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_publication_date
+    - node.type.research_article
+  module:
+    - datetime
+id: node.research_article.field_publication_date
+field_name: field_publication_date
+entity_type: node
+bundle: research_article
+label: 'Publication date'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime
